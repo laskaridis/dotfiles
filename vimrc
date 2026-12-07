@@ -39,8 +39,9 @@ Plugin 'kana/vim-textobj-user'
 Plugin 'nelstrom/vim-textobj-rubyblock'
 " Navigate tags in open file
 Plugin 'majutsushi/tagbar'
-" Go language support
-Plugin 'fatih/vim-go'
+" Fast grepping
+Plugin 'junegunn/fzf'
+Plugin 'junegunn/fzf.vim'
 
 call vundle#end()
 filetype plugin indent on
@@ -94,6 +95,12 @@ map <Leader>t :call RunCurrentSpecFile()<CR>
 map <Leader>s :call RunNearestSpec()<CR>
 map <Leader>l :call RunLastSpec()<CR>
 map <Leader>a :call RunAllSpecs()<CR>
+
+" File content grepping - requires ripgrep installed
+map <Leader>g :Rg<CR>
+
+" Filename search - requires fzf installed
+map <Leader>f :Files<CR>
 
 " Quicker window movement
 nnoremap <C-j> <C-w>j
